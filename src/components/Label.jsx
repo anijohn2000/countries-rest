@@ -1,6 +1,6 @@
-import { Button, Link, Text } from "@chakra-ui/react";
+import { Link } from "@chakra-ui/react";
 import React, { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 export default function Label({ border, bg, countrySelected , shadow}) {
   const [label, setLabel] = useState("");
